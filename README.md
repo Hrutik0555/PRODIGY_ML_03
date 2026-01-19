@@ -82,8 +82,7 @@ Or run the training script:
     │   └── svm_model.pkl
     │
     ├── README.md
-    ├── requirements.txt
-    └── LICENSE
+    └── requirements.txt
 
 ------------------------------------------------------------------------
 
