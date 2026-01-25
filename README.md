@@ -32,7 +32,7 @@ https://www.kaggle.com/c/dogs-vs-cats/data
 
 ### 1️⃣ Clone the Repository
 
-    git clone https://github.com/your-username/cats-dogs-svm-classifier.git
+    git clone https://github.com/Hrutik0555/PRODIGY_ML_03.git
     cd cats-dogs-svm-classifier
 
 ### 2️⃣ Install Dependencies
